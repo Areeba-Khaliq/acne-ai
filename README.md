@@ -87,17 +87,6 @@ An AI dermatologist assistant powered by an LLM that can answer questions relate
 - Secure password hashing
 - User history
 
-# Model Performance
-
-| Task | Accuracy |
-|------|----------|
-| Acne Detection | **94%** |
-| Acne Type Classification | **89%** |
-| Severity Classification | **86%** |
-
-
----
-
 # Tech Stack
 **Frontend**: React, Vite, Tailwind CSS, React Router, Axios, Framer Motion, Lucide Icons
 
@@ -113,56 +102,36 @@ An AI dermatologist assistant powered by an LLM that can answer questions relate
 
 # Getting Started
 
+The frontend (React + Vite) and the API (FastAPI, in `app/`) both run from the repository root.
+
 ## Clone the repository
 
 ```bash
-git clone https://github.com/USERNAME/AcneAI.git
-```
-
-```
-cd AcneAI
+git clone https://github.com/uswa-f23/acne-ai.git
+cd acne-ai
 ```
 
 ## Frontend
 
 ```bash
-cd frontend
 npm install
 npm run dev
 ```
 
-
 ## Backend
 
 ```bash
-cd backend
-
 python -m venv .venv
-
-source .venv/bin/activate
-```
-
-Windows
-
-```bash
-.venv\Scripts\activate
-```
-
-Install dependencies
-
-```bash
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-```
-
-Run FastAPI
-
-```bash
 uvicorn app.main:app --reload
 ```
 
+The exported ONNX models are in `models/`.
+
 ## Environment Variables
 
-Create a `.env` file inside the backend directory.
+Create a `.env` file in the repository root (see `.env.example`).
 
 ```
 DATABASE_URL=
@@ -182,11 +151,10 @@ JWT_SECRET=
 
 ---
 
-# 🎥 Demo
+# Demo
 
-```
-https://drive.google.com/file/d/1UlRXijsR0nhDGarXGlVuL_22rU9NOMPi/view
-```
+- Live app: https://acne-ai-seven.vercel.app
+- Video walkthrough: https://drive.google.com/file/d/1UlRXijsR0nhDGarXGlVuL_22rU9NOMPi/view
 
 ---
 
